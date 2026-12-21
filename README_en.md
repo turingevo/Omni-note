@@ -1,6 +1,6 @@
 [![English](https://img.shields.io/badge/lang-English-blue)](README_en.md) [![中文](https://img.shields.io/badge/语言-中文-red)](README.md) [![Release](https://img.shields.io/github/v/release/turingevo/Omni-note)](https://github.com/turingevo/Omni-note/releases) [![WebSite](https://img.shields.io/badge/website-turingevo.com-2ea44f)](https://turingevo.com)
 
-# OmniNote — Your Local AI Knowledge Brain
+# Omni-note — Your Local AI Knowledge Brain
 
 > **Multimodal Notes × Graph RAG × 9 Output Engines × Agent Platform**
 > Local Edition keeps everything on your machine; Cloud Edition works with a single API key.
@@ -9,19 +9,19 @@
 
 ## 🎬 Video Demo
 
-[![OmniNote video demo](bilibili-demo-cover.jpg)](https://www.bilibili.com/video/BV1nUxB65EHS?t=5.2)
+[![Omni-note video demo](bilibili-demo-cover.jpg)](https://www.bilibili.com/video/BV1nUxB65EHS?t=5.2)
 
 📺 **[Bilibili: a free NotebookLM alternative — local knowledge base + nine AI outputs](https://www.bilibili.com/video/BV1nUxB65EHS?t=5.2)**
 
-![OmniNote UI](turingevo.com-OmniNote-1.png)
+![Omni-note UI](turingevo.com-Omni-note-1.png)
 
-![OmniNote knowledge base](turingevo.com-OmniNote-2.png)
+![Omni-note knowledge base](turingevo.com-Omni-note-2.png)
 
 ---
 
-## Why OmniNote?
+## Why Omni-note?
 
-| | OmniNote | Traditional Notes | Cloud AI Notes |
+| | Omni-note | Traditional Notes | Cloud AI Notes |
 |---|:---:|:---:|:---:|
 | Data Privacy | ✅ Local Edition is 100% local, data encrypted | ✅ Local storage | ❌ Uploaded to cloud |
 | Multimodal | ✅ Text / Image / Audio / Video | ❌ Text only | ⚠️ Partial |

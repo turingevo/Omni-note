@@ -1,6 +1,6 @@
 [![English](https://img.shields.io/badge/lang-English-blue)](README_en.md) [![中文](https://img.shields.io/badge/语言-中文-red)](README.md) [![Release](https://img.shields.io/github/v/release/turingevo/Omni-note)](https://github.com/turingevo/Omni-note/releases) [![WebSite](https://img.shields.io/badge/官网-turingevo.com-2ea44f)](https://turingevo.com)
 
-# OmniNote — 你的本地 AI 知识大脑
+# Omni-note — 你的本地 AI 知识大脑
 
 > **多模态笔记 × Graph RAG × 9 种产出引擎 × AGENT 平台**
 > 本地版数据不出电脑；云端版填一个 API Key 就能用。
@@ -9,19 +9,19 @@
 
 ## 🎬 视频演示
 
-[![OmniNote 视频演示](bilibili-demo-cover.jpg)](https://www.bilibili.com/video/BV1nUxB65EHS?t=5.2)
+[![Omni-note 视频演示](bilibili-demo-cover.jpg)](https://www.bilibili.com/video/BV1nUxB65EHS?t=5.2)
 
 📺 **[B 站：免费替代 NotebookLM —— 本地知识库 + 九种 AI 产出](https://www.bilibili.com/video/BV1nUxB65EHS?t=5.2)**
 
-![OmniNote 界面](turingevo.com-OmniNote-1.png)
+![Omni-note 界面](turingevo.com-Omni-note-1.png)
 
-![OmniNote 知识库](turingevo.com-OmniNote-2.png)
+![Omni-note 知识库](turingevo.com-Omni-note-2.png)
 
 ---
 
-## 为什么选择 OmniNote？
+## 为什么选择 Omni-note？
 
-| | OmniNote | 传统笔记 | 云端 AI 笔记 |
+| | Omni-note | 传统笔记 | 云端 AI 笔记 |
 |---|:---:|:---:|:---:|
 | 数据隐私 | ✅ 本地版 100% 本地，数据加密 | ✅ 本地存储 | ❌ 上传云端 |
 | 多模态理解 | ✅ 文本/图片/音频/视频 | ❌ 纯文本 | ⚠️ 部分支持 |
